@@ -1,0 +1,76 @@
+.container {
+  width: 35%;
+  margin-top: 50px;
+  border: 2px solid black;
+  margin-left: 200px;
+
+}
+
+h2 {
+  text-align: center;
+}
+
+.form-group {
+
+  width: auto;
+  display: flex;
+  direction: row;
+  margin-left: 20px;
+
+}
+
+.todo-input {
+  width: 150px;
+}
+
+button {
+  margin-left: 15px;
+  background-color: black;
+  color: white;
+}
+
+.list {
+
+  margin-top: 20px;
+  color: white;
+}
+
+li {
+  background-color: black;
+
+  margin: 15px;
+  margin-left: -20px;
+  font-size: 8px;
+  padding: 5px;
+}
+
+.list-items {
+  display: flex;
+
+}
+
+.list-items .list-item-list {
+  flex: 1;
+}
+
+.list-items .list-item-icons {
+  padding-left: 5px;
+  font-size: 10px;
+
+}
+
+#complete {
+  color: green;
+}
+
+#edit {
+  color: blue;
+}
+
+#delete {
+  color: orange;
+}
+#list-item{
+  text-decoration: line-through;
+  opacity: 0.6;
+}
